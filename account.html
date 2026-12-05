@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="سجل دخولك أو أنشئ حساب جديد في JUST KICK.">
+  <title>تسجيل الدخول | JUST KICK</title>
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&amp;family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-strip"><p>خطوتك الجاية تبدأ من هنا <span>—</span> Your next step starts here</p></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="JUST KICK الرئيسية"><img src="images/logo.webp" alt="JUST KICK" width="620" height="442"></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="فتح القائمة">
+      <label class="menu-button" for="nav-toggle"><span></span><span></span><span></span></label>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية <small>Home</small></a>
+        <a href="products.html">الأحذية <small>Collection</small></a>
+        <a href="contact.html">تواصل معنا <small>Contact</small></a>
+        <a class="active" aria-current="page" href="account.html">حسابي <small>Account</small></a>
+      </nav>
+      <a class="nav-cta" href="products.html">تسوق الآن <span>Shop Now</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section auth-section">
+      <div class="container auth-layout">
+        <div class="auth-card">
+          <input class="auth-radio" type="radio" name="auth" id="tab-login" checked>
+          <input class="auth-radio" type="radio" name="auth" id="tab-signup">
+          <div class="auth-tabs" role="presentation">
+            <label for="tab-login">تسجيل الدخول <span>Log in</span></label>
+            <label for="tab-signup">إنشاء حساب <span>Sign up</span></label>
+          </div>
+
+          <form class="auth-form form-login" action="index.html" method="get">
+            <h1>أهلاً <em>بعودتك.</em></h1>
+            <p class="auth-lead">سجل دخولك وكمل من حيث وقفت.</p>
+          <div class="field">
+            <label for="login-email">البريد الإلكتروني <span>Email</span></label>
+            <input id="login-email" type="email" name="email" dir="ltr" placeholder="name@example.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="login-password">كلمة السر <span>Password</span></label>
+            <input id="login-password" type="password" dir="ltr" autocomplete="current-password" minlength="8" required>
+          </div>
+
+            <div class="auth-row">
+              <label class="check"><input type="checkbox" name="remember"> <span>تذكرني</span></label>
+              <a href="contact.html">نسيت كلمة السر؟</a>
+            </div>
+            <button class="button button-red auth-submit" type="submit">دخول <span>Log in</span></button>
+            <p class="auth-switch">لسه معندكش حساب؟ <label for="tab-signup">أنشئ حساب جديد</label></p>
+          </form>
+
+          <form class="auth-form form-signup" action="index.html" method="get">
+            <h1>ابدأ <em>رحلتك.</em></h1>
+            <p class="auth-lead">أنشئ حسابك في دقيقة وخليك أول من يعرف بالموديلات الجديدة.</p>
+          <div class="field">
+            <label for="signup-name">الاسم بالكامل <span>Full name</span></label>
+            <input id="signup-name" type="text" name="name" autocomplete="name" minlength="3" required>
+          </div>
+          <div class="field">
+            <label for="signup-email">البريد الإلكتروني <span>Email</span></label>
+            <input id="signup-email" type="email" name="email" dir="ltr" placeholder="name@example.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="signup-phone">رقم الموبايل <span>Phone</span></label>
+            <input id="signup-phone" type="tel" name="phone" dir="ltr" placeholder="01012345678" inputmode="numeric" autocomplete="tel" pattern="01[0125][0-9]{{8}}" title="رقم موبايل مصري من 11 رقم يبدأ بـ 01" required>
+          </div>
+          <div class="field">
+            <label for="signup-password">كلمة السر <span>Password</span></label>
+            <input id="signup-password" type="password" dir="ltr" autocomplete="new-password" minlength="8" required>
+          </div>
+
+            <p class="auth-hint">٨ حروف أو أرقام على الأقل.</p>
+            <label class="check"><input type="checkbox" name="terms" required> <span>أوافق على الشروط وسياسة الخصوصية</span></label>
+            <button class="button button-red auth-submit" type="submit">إنشاء الحساب <span>Create account</span></button>
+            <p class="auth-switch">عندك حساب بالفعل؟ <label for="tab-login">سجل دخولك</label></p>
+          </form>
+        </div>
+
+        <aside class="auth-aside">
+          <p class="eyebrow"><span></span> JOIN THE TEAM</p>
+          <h2>خطوتك الجاية <em>أسهل.</em></h2>
+          <ul>
+            <li><strong>01</strong> اعرف الموديلات الجديدة قبل أي حد</li>
+            <li><strong>02</strong> اطلب وتابع طلباتك بسهولة</li>
+            <li><strong>03</strong> احفظ المقاسات المفضلة عندك</li>
+          </ul>
+          <div class="auth-watermark" aria-hidden="true">JK</div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <img src="images/logo.webp" alt="JUST KICK" width="620" height="442" loading="lazy">
+        <p>خطوتك، ستايلك، اختيارك.<br><span>Your step. Your style. Your choice.</span></p>
+      </div>
+      <div class="footer-links">
+        <h4>تصفح <span>Explore</span></h4>
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">كل الأحذية</a>
+        <a href="contact.html">تواصل معنا</a>
+        <a href="account.html">تسجيل الدخول</a>
+      </div>
+      <div class="footer-links">
+        <h4>تابعنا <span>Follow us</span></h4>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+        <a href="https://wa.me/201000000000" target="_blank" rel="noopener">WhatsApp ↗</a>
+      </div>
+      <div class="footer-note">
+        <p>STEP INTO<br><strong>YOUR STYLE.</strong></p>
+        <span>JUST KICK © 2026</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 JUST KICK. جميع الحقوق محفوظة.</span>
+      <span>MADE TO MOVE.</span>
+    </div>
+  </footer>
+</body>
+</html>
