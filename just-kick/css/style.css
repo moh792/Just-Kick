@@ -1107,7 +1107,7 @@ img {
 
 .auth-section {
   background: #f8f8f8;
-  padding-block: clamp(36px, 6vw, 80px);
+  padding-block: clamp(32px, 6vw, 70px);
 }
 
 .auth-layout {
@@ -1181,14 +1181,14 @@ img {
   display: block;
 }
 
-.auth-form h1 {
+.auth-form h2 {
   font-size: clamp(32px, 5vw, 42px);
   line-height: 1.25;
   margin: 0 0 6px;
   font-weight: 900;
 }
 
-.auth-form h1 em {
+.auth-form h2 em {
   font-style: normal;
   color: var(--red);
 }
